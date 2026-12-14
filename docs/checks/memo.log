@@ -1,0 +1,7 @@
+﻿COMMAND: python -m handoff_research check --ac MEMO
+[MEMO] PASS 正文汉字数在 3000 到 5000 之间 :: 实际 3646 字
+[MEMO] PASS 引用的来源编号均已登记 :: 通过
+[MEMO] PASS 全部来源在正文被引用 :: 通过
+[MEMO] PASS 五段结构齐全 :: 通过
+
+结果：PASS，检查项 4，失败 0

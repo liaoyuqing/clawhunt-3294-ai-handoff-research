@@ -1,0 +1,24 @@
+{
+  "project": "会员空间平台 · 客服 AI 辅助与转人工机制公开案例研究",
+  "version": "1.0.0",
+  "accessed_date": "2026-12-14",
+  "thresholds": {
+    "products": 3,
+    "categories": 5,
+    "prohibited": 8,
+    "borrowings": 6,
+    "sources": 8,
+    "memo_cjk_min": 3000,
+    "memo_cjk_max": 5000
+  },
+  "principles": [
+    "AI 输出进复核队列",
+    "不直接对外发送",
+    "不计算金额"
+  ],
+  "mappings": [
+    "管家",
+    "员工助手",
+    "转人工"
+  ]
+}

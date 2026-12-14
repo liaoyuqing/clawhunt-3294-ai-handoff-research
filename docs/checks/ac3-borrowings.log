@@ -1,0 +1,9 @@
+﻿COMMAND: python -m handoff_research check --ac AC3
+[AC3] PASS 可借鉴点不少于 6 条 :: 实际 8 条
+[AC3] PASS 逐条标注三项原则且取值为布尔 :: 通过
+[AC3] PASS 每条映射到管家/员工助手/转人工 :: 通过
+[AC3] PASS 三个落点均有覆盖 :: 通过
+[AC3] PASS 不符合项必须写差异说明 :: 通过
+[AC3] PASS 每条均有有效来源编号 :: 通过
+
+结果：PASS，检查项 6，失败 0

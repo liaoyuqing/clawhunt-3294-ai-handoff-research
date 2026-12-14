@@ -1,0 +1,149 @@
+{
+  "items": [
+    {
+      "id": "B1",
+      "title": "置信度阈值触发同事补位",
+      "what": "AI 置信度低于阈值时不直接答复，而是把草稿与待决问题交给同事，同事回复后由 AI 发出最终回复。",
+      "applies_to": [
+        "管家",
+        "员工助手"
+      ],
+      "principles": {
+        "review_queue": true,
+        "no_direct_send": true,
+        "no_amount_calc": true
+      },
+      "note": "阈值只决定是否请人复核；金额仍由人计算。",
+      "sources": [
+        "S02"
+      ]
+    },
+    {
+      "id": "B2",
+      "title": "四类默认转人工触发",
+      "what": "明确要求人工、强烈不满、重复循环、含糊关键词四类默认触发，另可加首轮升级。",
+      "applies_to": [
+        "管家",
+        "转人工"
+      ],
+      "principles": {
+        "review_queue": true,
+        "no_direct_send": true,
+        "no_amount_calc": true
+      },
+      "note": "关键词表须本地化，不能照搬英文 agent/support。",
+      "sources": [
+        "S01"
+      ]
+    },
+    {
+      "id": "B3",
+      "title": "升级前打包上下文",
+      "what": "转人工前收集订单号、会员号、标签与字段，并附对话摘要，避免用户重复描述。",
+      "applies_to": [
+        "转人工"
+      ],
+      "principles": {
+        "review_queue": true,
+        "no_direct_send": true,
+        "no_amount_calc": true
+      },
+      "note": "只传必要字段，敏感字段脱敏。",
+      "sources": [
+        "S02",
+        "S06"
+      ]
+    },
+    {
+      "id": "B4",
+      "title": "按可用性决定转人工方式",
+      "what": "工作时间与坐席在线时转即时会话，否则改走留言或工单，并向用户说明。",
+      "applies_to": [
+        "转人工"
+      ],
+      "principles": {
+        "review_queue": true,
+        "no_direct_send": true,
+        "no_amount_calc": true
+      },
+      "note": "可用性判断取本地排班，不接境外服务。",
+      "sources": [
+        "S09",
+        "S14"
+      ]
+    },
+    {
+      "id": "B5",
+      "title": "答案可回溯到知识条目",
+      "what": "回答只使用已启用的知识条目，并在草稿中附来源标题与更新时间。",
+      "applies_to": [
+        "管家",
+        "员工助手"
+      ],
+      "principles": {
+        "review_queue": true,
+        "no_direct_send": false,
+        "no_amount_calc": true
+      },
+      "note": "原机制允许直接对外发送；本项目只取引用能力，并强制进入复核队列后才可发送。",
+      "sources": [
+        "S03",
+        "S04"
+      ]
+    },
+    {
+      "id": "B6",
+      "title": "建议回复由人确认后发送",
+      "what": "坐席侧 AI 生成建议回复与建议宏，坐席编辑确认后才发送。",
+      "applies_to": [
+        "员工助手"
+      ],
+      "principles": {
+        "review_queue": true,
+        "no_direct_send": true,
+        "no_amount_calc": true
+      },
+      "note": "草稿不写入会话，确认动作留痕。",
+      "sources": [
+        "S08"
+      ]
+    },
+    {
+      "id": "B7",
+      "title": "自动化主题上限",
+      "what": "一轮对话最多自动处理 N 个主题，超出即停止自动应答并转人工。",
+      "applies_to": [
+        "管家",
+        "转人工"
+      ],
+      "principles": {
+        "review_queue": true,
+        "no_direct_send": true,
+        "no_amount_calc": true
+      },
+      "note": "上限按业务复杂度设定，可从 2 起步。",
+      "sources": [
+        "S06"
+      ]
+    },
+    {
+      "id": "B8",
+      "title": "指标分层口径",
+      "what": "分开统计解决率、转人工率、首次响应时长与满意度，并注明分母。",
+      "applies_to": [
+        "转人工"
+      ],
+      "principles": {
+        "review_queue": true,
+        "no_direct_send": true,
+        "no_amount_calc": true
+      },
+      "note": "厂商口径不同，跨产品数字不可直接比较。",
+      "sources": [
+        "S15",
+        "S16",
+        "S05"
+      ]
+    }
+  ]
+}

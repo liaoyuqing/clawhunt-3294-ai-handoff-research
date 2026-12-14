@@ -1,0 +1,12 @@
+﻿COMMAND: python -m handoff_research report
+{
+  "products": 3,
+  "categories": 6,
+  "matrix_cells": 18,
+  "prohibited": 10,
+  "borrowings": 8,
+  "sources": 16,
+  "dialogs": 3,
+  "memo_cjk": 3646,
+  "findings": 34
+}

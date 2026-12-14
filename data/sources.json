@@ -1,0 +1,148 @@
+{
+  "sources": [
+    {
+      "id": "S01",
+      "title": "Manage Fin AI Agent's escalation guidance and rules",
+      "publisher": "Intercom Help Center",
+      "url": "https://www.intercom.com/help/en/articles/12396892-manage-fin-ai-agent-s-escalation-guidance-and-rules",
+      "accessed": "2026-12-14",
+      "kind": "official-doc",
+      "note": "默认升级行为、Escalation Rules、Escalation Guidance、升级后 Workflows 路由"
+    },
+    {
+      "id": "S02",
+      "title": "Ask a teammate for help with Fin's replies (Human in the Loop)",
+      "publisher": "Intercom Help Center",
+      "url": "https://www.intercom.com/help/en/articles/16198358-ask-a-teammate-for-help-with-fin-s-replies-human-in-the-loop",
+      "accessed": "2026-12-14",
+      "kind": "official-doc",
+      "note": "置信度阈值、敏感话题签核、草稿复核周期与超时策略"
+    },
+    {
+      "id": "S03",
+      "title": "Fin AI Agent explained",
+      "publisher": "Intercom Help Center",
+      "url": "https://www.intercom.com/help/en/articles/7120684-fin-ai-agent-explained",
+      "accessed": "2026-12-14",
+      "kind": "official-doc",
+      "note": "检索-重排-摘要-升级判定的模型分层；多来源生成"
+    },
+    {
+      "id": "S04",
+      "title": "Knowledge sources to power AI, agents and self-serve support",
+      "publisher": "Intercom Help Center",
+      "url": "https://www.intercom.com/help/en/articles/9440354-knowledge-sources-to-power-ai-agents-and-self-serve-support",
+      "accessed": "2026-12-14",
+      "kind": "official-doc",
+      "note": "帮助中心、内部文章、PDF、网页等知识来源的统一管理"
+    },
+    {
+      "id": "S05",
+      "title": "Fin AI Agent FAQs",
+      "publisher": "Intercom Help Center",
+      "url": "https://www.intercom.com/help/en/articles/7837535-fin-ai-agent-faqs",
+      "accessed": "2026-12-14",
+      "kind": "official-doc",
+      "note": "回答可能随模型动态变化；同一会话内不保留记忆；仅从已解决会话学习"
+    },
+    {
+      "id": "S06",
+      "title": "Configuring escalation strategies and flows for AI agents",
+      "publisher": "Zendesk Help Center",
+      "url": "https://support.zendesk.com/hc/en-us/articles/8357756604186-Configuring-escalation-strategies-and-flows-for-AI-agents",
+      "accessed": "2026-12-14",
+      "kind": "official-doc",
+      "note": "escalation block、升级前收集信息、邮件自动化主题上限、至少一条消息才可升级"
+    },
+    {
+      "id": "S07",
+      "title": "Generative replies in AI agents FAQs",
+      "publisher": "Zendesk Help Center",
+      "url": "https://support.zendesk.com/hc/en-us/articles/8357756420506-Generative-replies-in-AI-agents-FAQs",
+      "accessed": "2026-12-14",
+      "kind": "official-doc",
+      "note": "导入知识源生成回复、OpenAI 子处理商、欧盟处理、PII 最小化"
+    },
+    {
+      "id": "S08",
+      "title": "About agent copilot",
+      "publisher": "Zendesk Help Center",
+      "url": "https://support.zendesk.com/hc/en-us/articles/7908817636378-About-agent-copilot",
+      "accessed": "2026-12-14",
+      "kind": "official-doc",
+      "note": "建议回复、建议宏、写作工具、坐席保持控制"
+    },
+    {
+      "id": "S09",
+      "title": "Checking business hours and agent availability during AI agent conversations",
+      "publisher": "Zendesk Help Center",
+      "url": "https://support.zendesk.com/hc/en-us/articles/8357749686554-Checking-business-hours-and-agent-availability-during-AI-agent-conversations",
+      "accessed": "2026-12-14",
+      "kind": "official-doc",
+      "note": "按工作时间、时区、假日与坐席可用性决定是否转人工"
+    },
+    {
+      "id": "S10",
+      "title": "机器人消息接口概览",
+      "publisher": "网易七鱼开发文档中心",
+      "url": "https://b.163.com/docs/qiyu/api/robot/robot-session/message-api-overview",
+      "accessed": "2026-12-14",
+      "kind": "official-doc",
+      "note": "独立机器人消息接口、转人工事件、文档目录含机器人统计与会话评价"
+    },
+    {
+      "id": "S11",
+      "title": "机器人转人工",
+      "publisher": "网易七鱼开发文档中心",
+      "url": "https://b.163.com/docs/qiyu/api/robot/robot-session/post-openapi-robot-session-transfer",
+      "accessed": "2026-12-14",
+      "kind": "official-doc",
+      "note": "转人工接口必填 robotId、groupId、appId、访客账号"
+    },
+    {
+      "id": "S12",
+      "title": "机器人会话通用结构",
+      "publisher": "网易七鱼开发文档中心",
+      "url": "https://b.163.com/docs/qiyu/api/robot/robot-session/session-common-structures",
+      "accessed": "2026-12-14",
+      "kind": "official-doc",
+      "note": "event_trans 转人工事件含 closeReason 触发原因与 transGuide 引导语"
+    },
+    {
+      "id": "S13",
+      "title": "智能辅助",
+      "publisher": "网易七鱼开发文档中心",
+      "url": "https://b.163.com/docs/qiyu/api/robot/robot-session/post-openapi-robot-session-assist",
+      "accessed": "2026-12-14",
+      "kind": "official-doc",
+      "note": "assistType 1 精准/2 推荐/4 未匹配，返回匹配得分"
+    },
+    {
+      "id": "S14",
+      "title": "会话配置（iOS）",
+      "publisher": "网易七鱼开发文档中心",
+      "url": "https://b.163.com/docs/qiyu/sdks/ios/conversation-config",
+      "accessed": "2026-12-14",
+      "kind": "official-doc",
+      "note": "指定客服、客服组、分流模板；openRobotInShuntMode 先机器人后人工"
+    },
+    {
+      "id": "S15",
+      "title": "Fin AI Agent outcomes",
+      "publisher": "Intercom Help Center",
+      "url": "https://www.intercom.com/help/en/articles/8205718-fin-ai-agent-outcomes",
+      "accessed": "2026-12-14",
+      "kind": "official-doc",
+      "note": "resolution 定义（确认解决或推定解决）与按 outcome 计费"
+    },
+    {
+      "id": "S16",
+      "title": "Analyzing overall AI agent performance",
+      "publisher": "Zendesk Help Center",
+      "url": "https://support.zendesk.com/hc/en-us/articles/11338937099034-Analyzing-overall-AI-agent-performance",
+      "accessed": "2026-12-14",
+      "kind": "official-doc",
+      "note": "会话量、理解会话、自动化、升级、BSAT；按渠道/用例/语言筛选"
+    }
+  ]
+}

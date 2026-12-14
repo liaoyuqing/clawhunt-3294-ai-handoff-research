@@ -1,0 +1,196 @@
+{
+  "categories": [
+    {
+      "id": "T1",
+      "name": "置信度不足或知识未命中"
+    },
+    {
+      "id": "T2",
+      "name": "用户主动要求人工"
+    },
+    {
+      "id": "T3",
+      "name": "敏感业务话题（退款、报价、合同）"
+    },
+    {
+      "id": "T4",
+      "name": "情绪激动或投诉升级"
+    },
+    {
+      "id": "T5",
+      "name": "连续未解决或重复提问"
+    },
+    {
+      "id": "T6",
+      "name": "服务可用性与技能路由"
+    }
+  ],
+  "cells": [
+    {
+      "product": "intercom",
+      "category": "T1",
+      "status": "supported",
+      "summary": "由升级判定模型决定；Human in the Loop 可在置信度低于阈值时改为请同事补位，阈值分档可调。",
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "product": "intercom",
+      "category": "T2",
+      "status": "supported",
+      "summary": "客户明确要求人工即直接升级；即使指引写明不要升级，也可能被该请求覆盖。",
+      "sources": [
+        "S01"
+      ]
+    },
+    {
+      "product": "intercom",
+      "category": "T3",
+      "status": "supported",
+      "summary": "退款、付款、账号变更等可配置为需同事签核，Fin 只出草稿并列出待决问题。",
+      "sources": [
+        "S02"
+      ]
+    },
+    {
+      "product": "intercom",
+      "category": "T4",
+      "status": "supported",
+      "summary": "识别到强烈不满会先尝试解决，再升级或先发出转人工邀请；连续两次只邀请一次。",
+      "sources": [
+        "S01"
+      ]
+    },
+    {
+      "product": "intercom",
+      "category": "T5",
+      "status": "supported",
+      "summary": "客户在三轮内重复同一问题触发升级；含糊说出 agent 或 support 也会触发邀请。",
+      "sources": [
+        "S01"
+      ]
+    },
+    {
+      "product": "intercom",
+      "category": "T6",
+      "status": "partial",
+      "summary": "升级后的路由与动作交给 Workflows；公开文档未给出按坐席在线状态自动改道的统一规则。",
+      "sources": [
+        "S01"
+      ]
+    },
+    {
+      "product": "zendesk",
+      "category": "T1",
+      "status": "supported",
+      "summary": "在对话流放置 escalation block，AI 无法解决即转；升级前可先收集订单号并写入字段。",
+      "sources": [
+        "S06"
+      ]
+    },
+    {
+      "product": "zendesk",
+      "category": "T2",
+      "status": "configurable",
+      "summary": "公开文章把复杂、紧急、敏感与无法解决列为主因；客户主动要求需在流程中显式编排。",
+      "sources": [
+        "S06"
+      ]
+    },
+    {
+      "product": "zendesk",
+      "category": "T3",
+      "status": "supported",
+      "summary": "复杂、紧急、敏感是官方给出的升级判据，敏感话题可在流程中单独分支。",
+      "sources": [
+        "S06"
+      ]
+    },
+    {
+      "product": "zendesk",
+      "category": "T4",
+      "status": "not_public",
+      "summary": "公开文章未提供情绪识别触发；可用标签或字段在流程中自行判定。",
+      "sources": [
+        "S06"
+      ]
+    },
+    {
+      "product": "zendesk",
+      "category": "T5",
+      "status": "supported",
+      "summary": "邮件 AI 可设自动化上限，完成指定主题数后停止应答并转人工。",
+      "sources": [
+        "S06"
+      ]
+    },
+    {
+      "product": "zendesk",
+      "category": "T6",
+      "status": "supported",
+      "summary": "可用性块按工作时间、时区、假日与坐席在线情况决定转人工或改走邮件。",
+      "sources": [
+        "S06",
+        "S09"
+      ]
+    },
+    {
+      "product": "qiyu",
+      "category": "T1",
+      "status": "supported",
+      "summary": "智能辅助以 assistType 为 4 表示未匹配并返回匹配得分，接入方据此转人工。",
+      "sources": [
+        "S13"
+      ]
+    },
+    {
+      "product": "qiyu",
+      "category": "T2",
+      "status": "supported",
+      "summary": "转人工是显式接口与事件，可由访客动作或业务判定触发，事件带引导语。",
+      "sources": [
+        "S11",
+        "S12"
+      ]
+    },
+    {
+      "product": "qiyu",
+      "category": "T3",
+      "status": "configurable",
+      "summary": "公开文档未给敏感话题清单；可按转人工分组与技能组把此类问题路由到专席。",
+      "sources": [
+        "S11",
+        "S14"
+      ]
+    },
+    {
+      "product": "qiyu",
+      "category": "T4",
+      "status": "not_public",
+      "summary": "公开文档未说明情绪识别；事件中的触发原因字段可用于业务侧统计与升级。",
+      "sources": [
+        "S12"
+      ]
+    },
+    {
+      "product": "qiyu",
+      "category": "T5",
+      "status": "not_public",
+      "summary": "公开文档未给重复次数阈值；可用转人工事件自建计数与升级策略。",
+      "sources": [
+        "S12"
+      ]
+    },
+    {
+      "product": "qiyu",
+      "category": "T6",
+      "status": "supported",
+      "summary": "可指定客服、客服组或分流模板，并支持先机器人后人工的分流模式。",
+      "sources": [
+        "S14"
+      ]
+    }
+  ]
+}

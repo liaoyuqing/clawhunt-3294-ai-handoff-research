@@ -1,0 +1,17 @@
+编号,标题,发布方,链接,访问日期,类型
+S01,Manage Fin AI Agent's escalation guidance and rules,Intercom Help Center,https://www.intercom.com/help/en/articles/12396892-manage-fin-ai-agent-s-escalation-guidance-and-rules,2026-12-14,official-doc
+S02,Ask a teammate for help with Fin's replies (Human in the Loop),Intercom Help Center,https://www.intercom.com/help/en/articles/16198358-ask-a-teammate-for-help-with-fin-s-replies-human-in-the-loop,2026-12-14,official-doc
+S03,Fin AI Agent explained,Intercom Help Center,https://www.intercom.com/help/en/articles/7120684-fin-ai-agent-explained,2026-12-14,official-doc
+S04,"Knowledge sources to power AI, agents and self-serve support",Intercom Help Center,https://www.intercom.com/help/en/articles/9440354-knowledge-sources-to-power-ai-agents-and-self-serve-support,2026-12-14,official-doc
+S05,Fin AI Agent FAQs,Intercom Help Center,https://www.intercom.com/help/en/articles/7837535-fin-ai-agent-faqs,2026-12-14,official-doc
+S06,Configuring escalation strategies and flows for AI agents,Zendesk Help Center,https://support.zendesk.com/hc/en-us/articles/8357756604186-Configuring-escalation-strategies-and-flows-for-AI-agents,2026-12-14,official-doc
+S07,Generative replies in AI agents FAQs,Zendesk Help Center,https://support.zendesk.com/hc/en-us/articles/8357756420506-Generative-replies-in-AI-agents-FAQs,2026-12-14,official-doc
+S08,About agent copilot,Zendesk Help Center,https://support.zendesk.com/hc/en-us/articles/7908817636378-About-agent-copilot,2026-12-14,official-doc
+S09,Checking business hours and agent availability during AI agent conversations,Zendesk Help Center,https://support.zendesk.com/hc/en-us/articles/8357749686554-Checking-business-hours-and-agent-availability-during-AI-agent-conversations,2026-12-14,official-doc
+S10,机器人消息接口概览,网易七鱼开发文档中心,https://b.163.com/docs/qiyu/api/robot/robot-session/message-api-overview,2026-12-14,official-doc
+S11,机器人转人工,网易七鱼开发文档中心,https://b.163.com/docs/qiyu/api/robot/robot-session/post-openapi-robot-session-transfer,2026-12-14,official-doc
+S12,机器人会话通用结构,网易七鱼开发文档中心,https://b.163.com/docs/qiyu/api/robot/robot-session/session-common-structures,2026-12-14,official-doc
+S13,智能辅助,网易七鱼开发文档中心,https://b.163.com/docs/qiyu/api/robot/robot-session/post-openapi-robot-session-assist,2026-12-14,official-doc
+S14,会话配置（iOS）,网易七鱼开发文档中心,https://b.163.com/docs/qiyu/sdks/ios/conversation-config,2026-12-14,official-doc
+S15,Fin AI Agent outcomes,Intercom Help Center,https://www.intercom.com/help/en/articles/8205718-fin-ai-agent-outcomes,2026-12-14,official-doc
+S16,Analyzing overall AI agent performance,Zendesk Help Center,https://support.zendesk.com/hc/en-us/articles/11338937099034-Analyzing-overall-AI-agent-performance,2026-12-14,official-doc

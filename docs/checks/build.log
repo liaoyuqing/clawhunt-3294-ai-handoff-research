@@ -1,0 +1,6 @@
+﻿COMMAND: python -m handoff_research build
+WROTE docs/borrowings.md  863 chars
+WROTE docs/handoff-matrix.md  1460 chars
+WROTE docs/prohibited-list.md  864 chars
+WROTE docs/sources.csv  2716 chars
+构建完成：4 个文件

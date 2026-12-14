@@ -1,0 +1,56 @@
+{
+  "products": [
+    {
+      "id": "intercom",
+      "name": "Intercom Fin",
+      "vendor": "Intercom",
+      "knowledge": "帮助中心文章、内部文章、PDF、网页；Content 库统一启停，可跨来源生成",
+      "handoff": "默认升级（明确要求、强烈不满、重复循环、含糊关键词）+ Escalation Rules + Escalation Guidance + Workflows 路由",
+      "draft": "Human in the Loop：Fin 出草稿并向同事说明缺什么，同事补充或批准后由 Fin 发出最终回复",
+      "metrics": "resolution rate、escalation rate、answer rate、CX score；resolution 指最后一条 AI 回答后客户不再求助",
+      "limits": "同一会话内不保留记忆；置信度评分在部分区域不可用；升级指引可能被“客户明确要求人工”覆盖",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S15"
+      ]
+    },
+    {
+      "id": "zendesk",
+      "name": "Zendesk AI agents",
+      "vendor": "Zendesk",
+      "knowledge": "导入知识源（帮助中心等），支持多知识源与检索规则",
+      "handoff": "对话流中的 escalation block + availability block + 邮件自动化主题上限",
+      "draft": "Agent copilot 建议回复由坐席确认后发送；AI agents 的生成式回复则直接发出",
+      "metrics": "总会话、理解会话、自动化率、升级率、BSAT；可按渠道、用例、语言过滤",
+      "limits": "情绪触发未公开；仅含至少一条消息的会话可升级；生成式回复由 OpenAI 作为子处理商并在欧盟处理",
+      "sources": [
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S16"
+      ]
+    },
+    {
+      "id": "qiyu",
+      "name": "网易七鱼",
+      "vendor": "网易（网易智企·云商）",
+      "knowledge": "知识库分为 FAQ、寒暄库、一触即达（BOT）；检索接口返回匹配得分",
+      "handoff": "显式转人工接口与事件（closeReason、transGuide）+ 客服/客服组/分流模板路由",
+      "draft": "智能辅助返回精准、推荐、未匹配三类答案与得分，供坐席选用",
+      "metrics": "开发文档目录含机器人统计与会话评价；解决率公式未公开",
+      "limits": "敏感话题清单、情绪识别与重复次数阈值未公开；未匹配时需接入方自行决定是否转人工",
+      "sources": [
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14"
+      ]
+    }
+  ]
+}

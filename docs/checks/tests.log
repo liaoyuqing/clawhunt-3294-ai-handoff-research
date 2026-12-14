@@ -1,0 +1,24 @@
+﻿COMMAND: python -m unittest discover -s tests -t . -v
+test_all_findings_pass (tests.test_ac.AcceptanceTest.test_all_findings_pass) ... ok
+test_borrowings_map_to_every_target (tests.test_ac.AcceptanceTest.test_borrowings_map_to_every_target) ... ok
+test_build_is_deterministic (tests.test_ac.AcceptanceTest.test_build_is_deterministic) ... ok
+test_matrix_shape (tests.test_ac.AcceptanceTest.test_matrix_shape) ... ok
+test_memo_within_word_budget (tests.test_ac.AcceptanceTest.test_memo_within_word_budget) ... ok
+test_prohibited_contains_hard_boundaries (tests.test_ac.AcceptanceTest.test_prohibited_contains_hard_boundaries) ... ok
+test_sources_have_access_dates (tests.test_ac.AcceptanceTest.test_sources_have_access_dates) ... ok
+test_blank_access_date_fails_ac4 (tests.test_negative.NegativeTest.test_blank_access_date_fails_ac4) ... ok
+test_cell_without_source_fails_ac1 (tests.test_negative.NegativeTest.test_cell_without_source_fails_ac1) ... ok
+test_four_categories_fail_ac1 (tests.test_negative.NegativeTest.test_four_categories_fail_ac1) ... ok
+test_full_sha_fails_hygiene (tests.test_negative.NegativeTest.test_full_sha_fails_hygiene) ... ok
+test_missing_contract_boundary_fails_ac2 (tests.test_negative.NegativeTest.test_missing_contract_boundary_fails_ac2) ... ok
+test_missing_principle_fails_ac3 (tests.test_negative.NegativeTest.test_missing_principle_fails_ac3) ... ok
+test_real_dialog_fails_ac4 (tests.test_negative.NegativeTest.test_real_dialog_fails_ac4) ... ok
+test_seven_prohibited_fail_ac2 (tests.test_negative.NegativeTest.test_seven_prohibited_fail_ac2) ... ok
+test_short_memo_fails_memo (tests.test_negative.NegativeTest.test_short_memo_fails_memo) ... ok
+test_stale_generated_doc_fails_sync (tests.test_negative.NegativeTest.test_stale_generated_doc_fails_sync) ... ok
+test_two_products_fail_ac1 (tests.test_negative.NegativeTest.test_two_products_fail_ac1) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.801s
+
+OK

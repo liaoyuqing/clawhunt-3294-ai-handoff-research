@@ -1,0 +1,8 @@
+﻿COMMAND: python -m handoff_research check --ac AC2
+[AC2] PASS 禁止事项不少于 8 条 :: 实际 10 条
+[AC2] PASS 覆盖报价、金额计算、合同条款 :: 通过
+[AC2] PASS 每条边界说明不少于 12 字 :: 通过
+[AC2] PASS 每条均标注来源编号 :: 通过
+[AC2] PASS 严重度取值合法 :: 通过
+
+结果：PASS，检查项 5，失败 0
