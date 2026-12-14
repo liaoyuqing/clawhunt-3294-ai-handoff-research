@@ -23,6 +23,10 @@
     {
       "id": "T6",
       "name": "服务可用性与技能路由"
+    },
+    {
+      "id": "T7",
+      "name": "交接上下文传递"
     }
   ],
   "cells": [
@@ -190,6 +194,35 @@
       "summary": "可指定客服、客服组或分流模板，并支持先机器人后人工的分流模式。",
       "sources": [
         "S14"
+      ]
+    },
+    {
+      "product": "intercom",
+      "category": "T7",
+      "status": "supported",
+      "summary": "升级时把对话历史、客户资料与已尝试处理一并交给接手同事；Human in the Loop 还会附上草稿与待决问题。",
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "product": "zendesk",
+      "category": "T7",
+      "status": "configurable",
+      "summary": "升级块可先收集订单号等字段再转人工，坐席在同一工单看到完整对话与字段值。",
+      "sources": [
+        "S06"
+      ]
+    },
+    {
+      "product": "qiyu",
+      "category": "T7",
+      "status": "supported",
+      "summary": "转人工事件附带引导语与业务参数，会话与访客信息随转接进入客服工作台。",
+      "sources": [
+        "S11",
+        "S12"
       ]
     }
   ]

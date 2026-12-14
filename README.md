@@ -9,7 +9,7 @@
 | 文件 | 内容 | 生成方式 |
 | --- | --- | --- |
 | `docs/memo.md` | 研究备忘录，五段结构，正文汉字数在 3000 到 5000 之间 | 手写 |
-| `docs/handoff-matrix.md` | 6 类触发条件 × 3 款产品的对照表，18 格均带来源编号 | `build` 生成 |
+| `docs/handoff-matrix.md` | 7 类触发条件 × 3 款产品的对照表，21 格均带来源编号 | `build` 生成 |
 | `docs/prohibited-list.md` | 10 条 AI 禁止事项，含报价、金额计算、合同条款三条硬边界 | `build` 生成 |
 | `docs/borrowings.md` | 8 条可借鉴点，逐条标注三项原则是否符合 | `build` 生成 |
 | `docs/sources.csv` | 16 条公开来源，含链接与访问日期 | `build` 生成 |
@@ -33,7 +33,7 @@ python -m unittest discover -s tests -t . -v
 
 ```text
 [AC1] PASS 覆盖 3 款产品 :: Intercom Fin、Zendesk AI agents、网易七鱼
-[AC1] PASS 触发条件不少于 5 类 :: 6 类：...
+[AC1] PASS 触发条件不少于 5 类 :: 7 类：...
 ...
 结果：PASS，检查项 34，失败 0
 ```
@@ -63,7 +63,7 @@ data/                 事实源，唯一可信输入
   config.json         阈值与原则
   sources.json        16 条来源
   products.json       3 款产品
-  matrix.json         6 类 × 3 款 = 18 格
+  matrix.json         7 类 × 3 款 = 21 格
   prohibited.json     10 条禁止事项
   borrowings.json     8 条可借鉴点
   dialogs.json        3 段虚构对话

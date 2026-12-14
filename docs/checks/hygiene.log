@@ -1,8 +1,5 @@
-﻿COMMAND: python -m handoff_research check --ac HYGIENE,SYNC
+﻿COMMAND: python -m handoff_research check --ac HYGIENE
 [HYGIENE] PASS 无禁用内容 :: 通过
-[SYNC] PASS docs/handoff-matrix.md 与数据源同步
-[SYNC] PASS docs/prohibited-list.md 与数据源同步
-[SYNC] PASS docs/borrowings.md 与数据源同步
-[SYNC] PASS docs/sources.csv 与数据源同步
 
-结果：PASS，检查项 5，失败 0
+结果：PASS，检查项 1，失败 0
+

@@ -19,6 +19,7 @@ test_stale_generated_doc_fails_sync (tests.test_negative.NegativeTest.test_stale
 test_two_products_fail_ac1 (tests.test_negative.NegativeTest.test_two_products_fail_ac1) ... ok
 
 ----------------------------------------------------------------------
-Ran 18 tests in 0.801s
+Ran 18 tests in 1.473s
 
 OK
+
